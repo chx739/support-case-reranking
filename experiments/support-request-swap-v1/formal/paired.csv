@@ -1,0 +1,2 @@
+a_both,b_support_only,c_generic_only,d_neither,net_scenarios,delta,ci95_low,ci95_high,exact_mcnemar_p,scenarios,seed,draws
+0,9,3,12,6,0.25,0.0,0.5,0.14599609375,24,20261124,10000

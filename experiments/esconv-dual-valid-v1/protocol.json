@@ -1,0 +1,81 @@
+{
+  "version": "esconv-dual-valid-v1",
+  "frozen_baseline_commit": "f0729471e73e83945bcf9dd7b17e35289cbd857a",
+  "upstream_revision": "f262d062ad74cb39b17ea476facc81568ddcba24",
+  "dataset": "ESConv author expanded 1300-dialogue release",
+  "evaluation_split": "valid",
+  "valid_source_dialogues": 195,
+  "block2156": {
+    "name": "用户轮后完整支持回复块",
+    "targets": 2156,
+    "methods": ["N0", "B", "D", "P", "G", "M"],
+    "method_items": 12936,
+    "prediction_source": "support-fit-standard-eval-v1 frozen predictions",
+    "reference": "complete immediately following supporter block, original order and newline",
+    "history": "original frozen Qwen 3072-token visible-history policy",
+    "new_generation_requests": 0,
+    "new_full_bert17_scoring_requests": 0,
+    "bert17_source_csv_sha256": "19f68a9f70a28c64b09f941d83d188c7b87063f1583aaddb8b2939aced9294bd",
+    "comparisons": [["P", "B"], ["P", "D"], ["M", "P"], ["M", "G"], ["B", "N0"]]
+  },
+  "utterance2621": {
+    "name": "作者扩展版目标、参考及历史窗口兼容；本项目 Qwen 双基线",
+    "targets": 2621,
+    "methods": ["N0", "B"],
+    "method_items": 5242,
+    "target_rule": "Every sys message with raw source message index greater than zero",
+    "key": "protocol plus source_dialogue_id plus target raw-message index",
+    "history": "Author-normalized prior messages encoded separately, EOS-separated with final EOS removed, last 160 BlenderbotSmall encoder token IDs",
+    "readable_history": "Decode retained per-source token fragments preserving original role and origin, including partially retained oldest message",
+    "reference": "Complete normalized target author token IDs decoded with explicit Transformers 4.9.2-compatible cleanup and retained special tokens",
+    "query_reference_separation": true,
+    "expected_previous_user": 2156,
+    "expected_previous_supporter": 465,
+    "expected_no_prior_user": 5,
+    "expected_history_truncations": 1769,
+    "comparisons": [["B", "N0"]]
+  },
+  "generation": {
+    "model": "Qwen2.5-7B-Instruct",
+    "retriever": "bge-large-en-v1.5",
+    "precision": "bfloat16",
+    "decoding": "greedy/sdpa/left",
+    "reply_tokens": 256,
+    "route": "acr.pipeline.generation_request B neutral route",
+    "B_examples": 3,
+    "train_library_rows": 10150,
+    "retrieval_depth": 20,
+    "candidate_pool": 8,
+    "example_tokens": 1200,
+    "batch": 2,
+    "cache_reuse": "Exact complete runtime request identity, including messages, ordered examples, chat-token hash, namespace, checkpoint, decoding and runtime"
+  },
+  "metrics": {
+    "tokenizer": "English lowercase NLTK word_tokenize with frozen English punkt_tab",
+    "BLEU": "Author COCO/NLGEval corpus BLEU-2 and BLEU-4",
+    "ROUGE-L": "Author LCS F-measure beta 1.2 without stemming, mean over targets",
+    "Distinct": "All valid per-response n-gram windows, corpus union over corpus count, no cross-response windows",
+    "Len": "Mean prediction length using the same NLTK tokens",
+    "percentage_score_scale": 100,
+    "Len_unit": "tokens per reply",
+    "BERTScore": {
+      "model": "roberta-large",
+      "base_config_layers": 24,
+      "active_encoder_layers": 17,
+      "dtype": "float32",
+      "use_fast_tokenizer": false,
+      "idf": false,
+      "rescale_with_baseline": false,
+      "all_layers": false,
+      "aggregation": "F1 times 100"
+    },
+    "bootstrap": {
+      "draws": 10000,
+      "seed": 20261117,
+      "cluster": "source_dialogue_id",
+      "aggregation": "target-weighted mean, and recomputed sampled corpus BLEU",
+      "repeated_clusters": "All constituent targets with sampled multiplicity",
+      "interval": "Unadjusted percentile 95%"
+    }
+  }
+}

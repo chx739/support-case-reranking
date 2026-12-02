@@ -1,0 +1,46 @@
+{
+  "experiment": "Psychology-Informed Support-Fit Reranking for Retrieval-Augmented Emotional Support",
+  "version": 1,
+  "seed": 20261117,
+  "calibration_revision": 2,
+  "calibration_reason": "After the span-ID and equal A/B budget revision, only 3/16 M query analyses had any grounded field. Final calibration changes the M query prompt to show grounded support needs explicitly and accepts equivalent existing-span encodings under strict validation. No further budget increase.",
+  "generation_shards": 3,
+  "supplementary_reply_diagnostic": ["M", "D"],
+  "budgets": {
+    "calibration_sources": 40,
+    "pilot_sources": 80,
+    "extes_sources": 40,
+    "smoke_sources": 16,
+    "ranking_pilot_sources": 40,
+    "ranking_extes_sources": 20,
+    "maximum_calibration_revisions": 2
+  },
+  "retrieval": {"M": 8, "k": 3, "depth": 20},
+  "inference": {
+    "generator": "Qwen2.5-7B-Instruct",
+    "judge": "Meta-Llama-3.1-8B-Instruct",
+    "retriever": "bge-large-en-v1.5",
+    "history_tokens": 3072,
+    "example_tokens": 1200,
+    "reply_tokens": 256,
+    "query_analysis_tokens": 256,
+    "candidate_analysis_tokens": 192,
+    "rank_tokens": 160,
+    "judge_tokens": 144,
+    "batch": 2,
+    "precision": "bfloat16",
+    "decoding": "greedy/sdpa/left",
+    "repair_attempts": 1
+  },
+  "methods": ["N0", "B", "D", "P", "G", "M"],
+  "predeclared_contrasts": [["M","P"],["P","D"],["M","G"],["M","B"],["B","N0"]],
+  "primary_reply_endpoint": "(wins + 0.5 * ties) / valid paired source-dialogue comparisons M vs P",
+  "ordering": "Fixed per-query presentation permutation. Equal or unresolved ranks cannot form a complete valid permutation and fall back to deterministic BGE order on second failure.",
+  "rating": {
+    "source": "independent blind agent review with third-agent resolution, or separately qualified machine diagnostics",
+    "qualification": {"calibration": 24, "holdout": 24, "minimum_per_class": 10, "minimum_parsed": 23},
+    "unknown": "Keep unknown, unresolved and missing outside complete-case scores and show denominators.",
+    "source_bootstrap": 10000
+  },
+  "scope": "Development pilot. ESConv valid only for calibration/pilot and ExTES for separate cross-source analysis. No training or new test outputs."
+}

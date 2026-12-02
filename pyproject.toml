@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "support-case-reranking"
+version = "0.1.0"
+description = "Research snapshot of support-case retrieval and reranking for emotional support conversations"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "six>=1.16,<2"]
+
+[project.optional-dependencies]
+inference = ["torch==2.5.1", "transformers==4.57.3", "accelerate==1.12.0", "safetensors==0.4.5"]
+test = ["pytest>=8,<10", "nltk==3.9.1"]
+metrics = ["nltk==3.9.1", "bert-score==0.3.13", "rouge-score==0.1.2"]
+
+[project.scripts]
+acr-optimal = "acr.optimal.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.setuptools.package-data]
+"acr.support_fit" = ["vendor/esconv_coco/*.txt", "vendor/esconv_coco/*.json", "resources/nltk_data/*.txt", "resources/nltk_data/tokenizers/punkt_tab/english/*"]
+"acr.optimal" = ["inference-config.json"]

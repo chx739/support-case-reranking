@@ -1,0 +1,42 @@
+{
+  "repository": "https://github.com/thu-coai/Emotional-Support-Conversation",
+  "commit": "f262d062ad74cb39b17ea476facc81568ddcba24",
+  "unmodified_sources": {
+    "bleu_scorer.py": {
+      "upstream_path": "codes_zcj/metric/pycocoevalcap/bleu/bleu_scorer.py",
+      "sha256": "0e0c224cf2da4b3ac9e463993d88b5b0ed8bc4ad214f64636aa92b57d79da44d"
+    },
+    "bleu.py": {
+      "upstream_path": "codes_zcj/metric/pycocoevalcap/bleu/bleu.py",
+      "sha256": "22e00b38be80b8f7ccc9e085eb0ffa529d110a0ad73d3c477aa1e937fa0afc1b"
+    },
+    "rouge.py": {
+      "upstream_path": "codes_zcj/metric/pycocoevalcap/rouge/rouge.py",
+      "sha256": "59f2ba8e43be852fcf277ff418409df5fd22ef44c57a904a0829dacbe9b8ce18"
+    },
+    "LICENSE-COCO.txt": {
+      "upstream_path": "codes_zcj/metric/pycocoevalcap/license.txt",
+      "sha256": "9f8590ca85ce66aa9c2635200c358cde5187c7891cc5b37798b354254a53b1d5"
+    },
+    "LICENSE-BLEU.txt": {
+      "upstream_path": "codes_zcj/metric/pycocoevalcap/bleu/LICENSE",
+      "sha256": "f830ffb6b163eeced2bcab2acbb8526fe365e40e865c364db691620a5840a252"
+    },
+    "LICENSE-ESConv.txt": {
+      "upstream_path": "LICENSE",
+      "sha256": "82656a050544ab820c9aa7b61433f5181f8e80cacd042377140962a3e3eb5721"
+    }
+  },
+  "nltk": {
+    "package_version": "3.9.1",
+    "resource": "punkt_tab/english",
+    "origin": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/tokenizers/punkt_tab.zip",
+    "files": {
+      "abbrev_types.txt": "92a3e070f43d9b4c5534758ca40ad7343b04e7e29bfe0c2eb658a39445a4f779",
+      "collocations.tab": "8e2da1225e4dd2cc9dba261ee231ccb134859e21b46006e7f472c5ee269af0cf",
+      "ortho_context.tab": "4bbcca25ed3d3f06c02402abf8419b9f033b8adc06e7b482eca4e45f81a5dc4c",
+      "sent_starters.txt": "f3f8535483e1dba487241b764945168123bca3209a9645e59acd1225dc76edac"
+    }
+  },
+  "notes": "Exact upstream bytes retained, including existing file headers and supplied license notices. Only these three COCO modules are imported; no upstream training/model dependency. English punkt_tab copied from the frozen audit resource."
+}

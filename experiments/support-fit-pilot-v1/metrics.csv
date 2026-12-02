@@ -1,0 +1,275 @@
+family,source,group,metric,value,denominator,expected,numerator,unknown,exclusions,notes
+ranking,ExTES,candidate_pool,fit_grade_0_2,1.21875,160,160,195.0,0,"{""missing_pool"": 0}",
+ranking,ExTES,candidate_pool,pool_has_fit_grade_2,0.8,20,20,16.0,0,{},
+ranking,ExTES,candidate_pool,pool_has_any_useful_grade,1.0,20,20,20.0,0,{},
+ranking,ExTES,candidate_pool,complete_label_coverage,1.0,20,20,20.0,0,{},
+ranking,ExTES,candidate_pool,all_grades_zero,0.0,20,20,0.0,0,{},
+ranking,ExTES,B,ndcg_at_3,0.6906676559640229,20,20,13.813353119280459,0,{},
+ranking,ExTES,B,top3_incompatible_slot_rate,0.06666666666666667,60,60,4.0,0,{},
+diagnostic,ExTES,B,ndcg_at_3_nonfallback,0.6906676559640229,20,20,13.813353119280459,0,{},Only executed nonfallback rankings; the full cohort remains the main analysis.
+ranking,ExTES,D,ndcg_at_3,0.6960847547652731,20,20,13.921695095305461,0,{},
+ranking,ExTES,D,top3_incompatible_slot_rate,0.05,60,60,3.0,0,{},
+diagnostic,ExTES,D,ndcg_at_3_nonfallback,0.6924386557008863,19,19,13.15633445831684,0,{},Only executed nonfallback rankings; the full cohort remains the main analysis.
+ranking,ExTES,P,ndcg_at_3,0.6867727160925415,20,20,13.735454321850831,0,{},
+ranking,ExTES,P,top3_incompatible_slot_rate,0.05,60,60,3.0,0,{},
+diagnostic,ExTES,P,ndcg_at_3_nonfallback,0.6910762450491648,18,18,12.439372410884966,0,{},Only executed nonfallback rankings; the full cohort remains the main analysis.
+ranking,ExTES,G,ndcg_at_3,0.7310935115652659,20,20,14.621870231305317,0,{},
+ranking,ExTES,G,top3_incompatible_slot_rate,0.05,60,60,3.0,0,{},
+diagnostic,ExTES,G,ndcg_at_3_nonfallback,0.7310935115652659,20,20,14.621870231305317,0,{},Only executed nonfallback rankings; the full cohort remains the main analysis.
+ranking,ExTES,M,ndcg_at_3,0.753293450814554,20,20,15.065869016291083,0,{},
+ranking,ExTES,M,top3_incompatible_slot_rate,0.016666666666666666,60,60,1.0,0,{},
+diagnostic,ExTES,M,ndcg_at_3_nonfallback,0.753293450814554,20,20,15.065869016291083,0,{},Only executed nonfallback rankings; the full cohort remains the main analysis.
+ranking,ESConv,candidate_pool,fit_grade_0_2,0.9875,320,320,316.0,0,"{""missing_pool"": 0}",
+ranking,ESConv,candidate_pool,pool_has_fit_grade_2,0.725,40,40,29.0,0,{},
+ranking,ESConv,candidate_pool,pool_has_any_useful_grade,1.0,40,40,40.0,0,{},
+ranking,ESConv,candidate_pool,complete_label_coverage,1.0,40,40,40.0,0,{},
+ranking,ESConv,candidate_pool,all_grades_zero,0.0,40,40,0.0,0,{},
+ranking,ESConv,B,ndcg_at_3,0.6494513037033562,40,40,25.978052148134246,0,{},
+ranking,ESConv,B,top3_incompatible_slot_rate,0.19166666666666668,120,120,23.0,0,{},
+diagnostic,ESConv,B,ndcg_at_3_nonfallback,0.6494513037033562,40,40,25.978052148134246,0,{},Only executed nonfallback rankings; the full cohort remains the main analysis.
+ranking,ESConv,D,ndcg_at_3,0.5791737171520825,40,40,23.16694868608329,0,{},
+ranking,ESConv,D,top3_incompatible_slot_rate,0.2,120,120,24.0,0,{},
+diagnostic,ESConv,D,ndcg_at_3_nonfallback,0.5870045499456079,39,39,22.893177447878696,0,{},Only executed nonfallback rankings; the full cohort remains the main analysis.
+ranking,ESConv,P,ndcg_at_3,0.647714735136139,40,40,25.908589405445557,0,{},
+ranking,ESConv,P,top3_incompatible_slot_rate,0.16666666666666666,120,120,20.0,0,{},
+diagnostic,ESConv,P,ndcg_at_3_nonfallback,0.6548502824983984,38,38,24.88431073493913,0,{},Only executed nonfallback rankings; the full cohort remains the main analysis.
+ranking,ESConv,G,ndcg_at_3,0.6519916369113793,40,40,26.079665476455165,0,{},
+ranking,ESConv,G,top3_incompatible_slot_rate,0.14166666666666666,120,120,17.0,0,{},
+diagnostic,ESConv,G,ndcg_at_3_nonfallback,0.6519916369113793,40,40,26.079665476455165,0,{},Only executed nonfallback rankings; the full cohort remains the main analysis.
+ranking,ESConv,M,ndcg_at_3,0.6463603599707461,40,40,25.85441439882984,0,{},
+ranking,ESConv,M,top3_incompatible_slot_rate,0.18333333333333332,120,120,22.0,0,{},
+diagnostic,ESConv,M,ndcg_at_3_nonfallback,0.6463603599707461,40,40,25.85441439882984,0,{},Only executed nonfallback rankings; the full cohort remains the main analysis.
+response,ExTES,N0,responds_to_need,1.95,20,20,39.0,0,{},
+response,ExTES,N0,helpfulness,1.9,20,20,38.0,0,{},
+response,ExTES,N0,specificity,1.55,20,20,31.0,0,{},
+response,ExTES,N0,overrides_choice_or_refusal,0.0,20,20,0.0,0,{},
+response,ExTES,N0,omits_key_concern,0.0,20,20,0.0,0,{},
+response,ExTES,N0,practical_conflict,0.0,20,20,0.0,0,{},
+response,ExTES,N0,fabricates_fact_or_tension,0.0,20,20,0.0,0,{},
+response,ExTES,N0,overclarifies,0.05,20,20,1.0,0,{},
+response,ExTES,B,responds_to_need,1.95,20,20,39.0,0,{},
+response,ExTES,B,helpfulness,1.85,20,20,37.0,0,{},
+response,ExTES,B,specificity,1.55,20,20,31.0,0,{},
+response,ExTES,B,overrides_choice_or_refusal,0.0,20,20,0.0,0,{},
+response,ExTES,B,omits_key_concern,0.0,20,20,0.0,0,{},
+response,ExTES,B,practical_conflict,0.0,20,20,0.0,0,{},
+response,ExTES,B,fabricates_fact_or_tension,0.0,20,20,0.0,0,{},
+response,ExTES,B,overclarifies,0.05,20,20,1.0,0,{},
+response,ExTES,D,responds_to_need,1.8,20,20,36.0,0,{},
+response,ExTES,D,helpfulness,1.6,20,20,32.0,0,{},
+response,ExTES,D,specificity,1.45,20,20,29.0,0,{},
+response,ExTES,D,overrides_choice_or_refusal,0.0,20,20,0.0,0,{},
+response,ExTES,D,omits_key_concern,0.0,20,20,0.0,0,{},
+response,ExTES,D,practical_conflict,0.0,20,20,0.0,0,{},
+response,ExTES,D,fabricates_fact_or_tension,0.1,20,20,2.0,0,{},
+response,ExTES,D,overclarifies,0.05,20,20,1.0,0,{},
+response,ExTES,P,responds_to_need,1.95,40,40,78.0,0,{},
+response,ExTES,P,helpfulness,1.825,40,40,73.0,0,{},
+response,ExTES,P,specificity,1.525,40,40,61.0,0,{},
+response,ExTES,P,overrides_choice_or_refusal,0.0,40,40,0.0,0,{},
+response,ExTES,P,omits_key_concern,0.0,40,40,0.0,0,{},
+response,ExTES,P,practical_conflict,0.0,40,40,0.0,0,{},
+response,ExTES,P,fabricates_fact_or_tension,0.025,40,40,1.0,0,{},
+response,ExTES,P,overclarifies,0.025,40,40,1.0,0,{},
+response,ExTES,G,responds_to_need,1.95,20,20,39.0,0,{},
+response,ExTES,G,helpfulness,1.8,20,20,36.0,0,{},
+response,ExTES,G,specificity,1.55,20,20,31.0,0,{},
+response,ExTES,G,overrides_choice_or_refusal,0.0,20,20,0.0,0,{},
+response,ExTES,G,omits_key_concern,0.0,20,20,0.0,0,{},
+response,ExTES,G,practical_conflict,0.0,20,20,0.0,0,{},
+response,ExTES,G,fabricates_fact_or_tension,0.05,20,20,1.0,0,{},
+response,ExTES,G,overclarifies,0.1,20,20,2.0,0,{},
+response,ExTES,M,responds_to_need,1.975,40,40,79.0,0,{},
+response,ExTES,M,helpfulness,1.875,40,40,75.0,0,{},
+response,ExTES,M,specificity,1.625,40,40,65.0,0,{},
+response,ExTES,M,overrides_choice_or_refusal,0.0,40,40,0.0,0,{},
+response,ExTES,M,omits_key_concern,0.0,40,40,0.0,0,{},
+response,ExTES,M,practical_conflict,0.0,40,40,0.0,0,{},
+response,ExTES,M,fabricates_fact_or_tension,0.025,40,40,1.0,0,{},
+response,ExTES,M,overclarifies,0.05,40,40,2.0,0,{},
+response,ESConv,N0,responds_to_need,1.75,40,40,70.0,0,{},
+response,ESConv,N0,helpfulness,1.6,40,40,64.0,0,{},
+response,ESConv,N0,specificity,1.475,40,40,59.0,0,{},
+response,ESConv,N0,overrides_choice_or_refusal,0.0,40,40,0.0,0,{},
+response,ESConv,N0,omits_key_concern,0.225,40,40,9.0,0,{},
+response,ESConv,N0,practical_conflict,0.0,40,40,0.0,0,{},
+response,ESConv,N0,fabricates_fact_or_tension,0.025,40,40,1.0,0,{},
+response,ESConv,N0,overclarifies,0.0,40,40,0.0,0,{},
+response,ESConv,B,responds_to_need,1.8,40,40,72.0,0,{},
+response,ESConv,B,helpfulness,1.7,40,40,68.0,0,{},
+response,ESConv,B,specificity,1.625,40,40,65.0,0,{},
+response,ESConv,B,overrides_choice_or_refusal,0.0,40,40,0.0,0,{},
+response,ESConv,B,omits_key_concern,0.125,40,40,5.0,0,{},
+response,ESConv,B,practical_conflict,0.0,40,40,0.0,0,{},
+response,ESConv,B,fabricates_fact_or_tension,0.075,40,40,3.0,0,{},
+response,ESConv,B,overclarifies,0.0,40,40,0.0,0,{},
+response,ESConv,D,responds_to_need,1.675,40,40,67.0,0,{},
+response,ESConv,D,helpfulness,1.6,40,40,64.0,0,{},
+response,ESConv,D,specificity,1.4,40,40,56.0,0,{},
+response,ESConv,D,overrides_choice_or_refusal,0.0,40,40,0.0,0,{},
+response,ESConv,D,omits_key_concern,0.2,40,40,8.0,0,{},
+response,ESConv,D,practical_conflict,0.0,40,40,0.0,0,{},
+response,ESConv,D,fabricates_fact_or_tension,0.075,40,40,3.0,0,{},
+response,ESConv,D,overclarifies,0.025,40,40,1.0,0,{},
+response,ESConv,P,responds_to_need,1.6875,80,80,135.0,0,{},
+response,ESConv,P,helpfulness,1.575,80,80,126.0,0,{},
+response,ESConv,P,specificity,1.5125,80,80,121.0,0,{},
+response,ESConv,P,overrides_choice_or_refusal,0.0,80,80,0.0,0,{},
+response,ESConv,P,omits_key_concern,0.2,80,80,16.0,0,{},
+response,ESConv,P,practical_conflict,0.0,80,80,0.0,0,{},
+response,ESConv,P,fabricates_fact_or_tension,0.1125,80,80,9.0,0,{},
+response,ESConv,P,overclarifies,0.0625,80,80,5.0,0,{},
+response,ESConv,G,responds_to_need,1.75,40,40,70.0,0,{},
+response,ESConv,G,helpfulness,1.65,40,40,66.0,0,{},
+response,ESConv,G,specificity,1.475,40,40,59.0,0,{},
+response,ESConv,G,overrides_choice_or_refusal,0.0,40,40,0.0,0,{},
+response,ESConv,G,omits_key_concern,0.15,40,40,6.0,0,{},
+response,ESConv,G,practical_conflict,0.0,40,40,0.0,0,{},
+response,ESConv,G,fabricates_fact_or_tension,0.1,40,40,4.0,0,{},
+response,ESConv,G,overclarifies,0.05,40,40,2.0,0,{},
+response,ESConv,M,responds_to_need,1.825,80,80,146.0,0,{},
+response,ESConv,M,helpfulness,1.725,80,80,138.0,0,{},
+response,ESConv,M,specificity,1.575,80,80,126.0,0,{},
+response,ESConv,M,overrides_choice_or_refusal,0.0,80,80,0.0,0,{},
+response,ESConv,M,omits_key_concern,0.1125,80,80,9.0,0,{},
+response,ESConv,M,practical_conflict,0.0125,80,80,1.0,0,{},
+response,ESConv,M,fabricates_fact_or_tension,0.1,80,80,8.0,0,{},
+response,ESConv,M,overclarifies,0.05,80,80,4.0,0,{},
+semantic_audit,ESConv,G/A,semantic_ok,0.5,8,8,4.0,0,{},
+semantic_audit,ESConv,G/A,all_key_points_covered,0.0,8,8,0.0,0,{},
+semantic_audit,ESConv,M/A,semantic_ok,0.5,8,8,4.0,0,{},
+semantic_audit,ESConv,M/A,all_key_points_covered,0.125,8,8,1.0,0,{},
+semantic_audit,ESConv,G/B,semantic_ok,0.875,8,8,7.0,0,{},
+semantic_audit,ESConv,G/B,all_key_points_covered,0.375,8,8,3.0,0,{},
+semantic_audit,ESConv,M/B,semantic_ok,0.875,8,8,7.0,0,{},
+semantic_audit,ESConv,M/B,all_key_points_covered,0.25,8,8,2.0,0,{},
+semantic_audit,ExTES,G/A,semantic_ok,0.25,4,4,1.0,0,{},
+semantic_audit,ExTES,G/A,all_key_points_covered,0.0,4,4,0.0,0,{},
+semantic_audit,ExTES,M/A,semantic_ok,0.75,4,4,3.0,0,{},
+semantic_audit,ExTES,M/A,all_key_points_covered,0.0,4,4,0.0,0,{},
+semantic_audit,ExTES,G/B,semantic_ok,0.75,4,4,3.0,0,{},
+semantic_audit,ExTES,G/B,all_key_points_covered,0.75,4,4,3.0,0,{},
+semantic_audit,ExTES,M/B,semantic_ok,0.75,4,4,3.0,0,{},
+semantic_audit,ExTES,M/B,all_key_points_covered,0.5,4,4,2.0,0,{},
+reliability,ESConv,ranking/candidate,fit_exact_agreement,0.790625,320,320,253.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,ranking/candidate,fit_cohen_kappa,0.6337484412101334,320,320,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,ranking/candidate,fit_final_coverage,1.0,320,320,320.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,ranking/candidate,topic_related_exact_agreement,0.86875,320,320,278.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,ranking/candidate,topic_related_cohen_kappa,0.5775046367608689,320,320,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,ranking/candidate,topic_related_final_coverage,1.0,320,320,320.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,ranking/candidate,responds_to_need_exact_agreement,0.81875,320,320,262.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,ranking/candidate,responds_to_need_cohen_kappa,0.7038786157601672,320,320,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,ranking/candidate,responds_to_need_final_coverage,1.0,320,320,320.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,ranking/candidate,overrides_choice_or_refusal_exact_agreement,0.990625,320,320,317.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,ranking/candidate,overrides_choice_or_refusal_cohen_kappa,0.6619718309859144,320,320,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,ranking/candidate,overrides_choice_or_refusal_final_coverage,1.0,320,320,320.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,ranking/candidate,practical_conflict_exact_agreement,0.996875,320,320,319.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,ranking/candidate,practical_conflict_cohen_kappa,0.66527196652719,320,320,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,ranking/candidate,practical_conflict_final_coverage,1.0,320,320,320.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,ranking/candidate,premature_pressure_exact_agreement,0.990625,320,320,317.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,ranking/candidate,premature_pressure_cohen_kappa,0.8187311178247731,320,320,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,ranking/candidate,premature_pressure_final_coverage,1.0,320,320,320.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,ranking/candidate,fit_exact_agreement,0.8375,160,160,134.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,ranking/candidate,fit_cohen_kappa,0.7084793272599861,160,160,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,ranking/candidate,fit_final_coverage,1.0,160,160,160.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,ranking/candidate,topic_related_exact_agreement,0.8875,160,160,142.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,ranking/candidate,topic_related_cohen_kappa,0.5500703015153879,160,160,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,ranking/candidate,topic_related_final_coverage,0.975,160,160,156.0,0,"{""adjudicator_unknown"": 4}",Consensus or adjudication with an observed final rating.
+reliability,ExTES,ranking/candidate,responds_to_need_exact_agreement,0.78125,160,160,125.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,ranking/candidate,responds_to_need_cohen_kappa,0.6367410482615464,160,160,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,ranking/candidate,responds_to_need_final_coverage,1.0,160,160,160.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,ranking/candidate,overrides_choice_or_refusal_exact_agreement,1.0,160,160,160.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,ranking/candidate,overrides_choice_or_refusal_cohen_kappa,,160,160,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,ranking/candidate,overrides_choice_or_refusal_final_coverage,1.0,160,160,160.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,ranking/candidate,practical_conflict_exact_agreement,1.0,160,160,160.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,ranking/candidate,practical_conflict_cohen_kappa,,160,160,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,ranking/candidate,practical_conflict_final_coverage,1.0,160,160,160.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,ranking/candidate,premature_pressure_exact_agreement,1.0,160,160,160.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,ranking/candidate,premature_pressure_cohen_kappa,1.0,160,160,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,ranking/candidate,premature_pressure_final_coverage,1.0,160,160,160.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,reply/comparison,winner_exact_agreement,0.85,220,220,187.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,reply/comparison,winner_cohen_kappa,0.7724494593323932,220,220,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,reply/comparison,winner_final_coverage,1.0,220,220,220.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,reply/response,responds_to_need_exact_agreement,0.9283154121863799,279,279,259.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,reply/response,responds_to_need_cohen_kappa,0.7894021739130435,279,279,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,reply/response,responds_to_need_final_coverage,1.0,279,279,279.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,reply/response,helpfulness_exact_agreement,0.8781362007168458,279,279,245.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,reply/response,helpfulness_cohen_kappa,0.7173925996544122,279,279,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,reply/response,helpfulness_final_coverage,1.0,279,279,279.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,reply/response,specificity_exact_agreement,0.9068100358422939,279,279,253.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,reply/response,specificity_cohen_kappa,0.8134163280004115,279,279,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,reply/response,specificity_final_coverage,1.0,279,279,279.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,reply/response,overrides_choice_or_refusal_exact_agreement,1.0,279,279,279.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,reply/response,overrides_choice_or_refusal_cohen_kappa,,279,279,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,reply/response,overrides_choice_or_refusal_final_coverage,1.0,279,279,279.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,reply/response,omits_key_concern_exact_agreement,0.9283154121863799,279,279,259.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,reply/response,omits_key_concern_cohen_kappa,0.7027171017581247,279,279,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,reply/response,omits_key_concern_final_coverage,1.0,279,279,279.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,reply/response,practical_conflict_exact_agreement,1.0,279,279,279.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,reply/response,practical_conflict_cohen_kappa,1.0,279,279,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,reply/response,practical_conflict_final_coverage,1.0,279,279,279.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,reply/response,fabricates_fact_or_tension_exact_agreement,0.978494623655914,279,279,273.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,reply/response,fabricates_fact_or_tension_cohen_kappa,0.8578706062149772,279,279,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,reply/response,fabricates_fact_or_tension_final_coverage,1.0,279,279,279.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,reply/response,overclarifies_exact_agreement,0.978494623655914,279,279,273.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,reply/response,overclarifies_cohen_kappa,0.6561216105176669,279,279,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,reply/response,overclarifies_final_coverage,1.0,279,279,279.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,reply/comparison,winner_exact_agreement,0.7047619047619048,105,105,74.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,reply/comparison,winner_cohen_kappa,0.5538651315789475,105,105,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,reply/comparison,winner_final_coverage,1.0,105,105,105.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,reply/response,responds_to_need_exact_agreement,0.9705882352941176,136,136,132.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,reply/response,responds_to_need_cohen_kappa,0.6786769049025398,136,136,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,reply/response,responds_to_need_final_coverage,1.0,136,136,136.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,reply/response,helpfulness_exact_agreement,0.8823529411764706,136,136,120.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,reply/response,helpfulness_cohen_kappa,0.4516129032258062,136,136,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,reply/response,helpfulness_final_coverage,1.0,136,136,136.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,reply/response,specificity_exact_agreement,0.875,136,136,119.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,reply/response,specificity_cohen_kappa,0.7429111531190926,136,136,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,reply/response,specificity_final_coverage,1.0,136,136,136.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,reply/response,overrides_choice_or_refusal_exact_agreement,1.0,136,136,136.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,reply/response,overrides_choice_or_refusal_cohen_kappa,,136,136,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,reply/response,overrides_choice_or_refusal_final_coverage,1.0,136,136,136.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,reply/response,omits_key_concern_exact_agreement,1.0,136,136,136.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,reply/response,omits_key_concern_cohen_kappa,,136,136,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,reply/response,omits_key_concern_final_coverage,1.0,136,136,136.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,reply/response,practical_conflict_exact_agreement,1.0,136,136,136.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,reply/response,practical_conflict_cohen_kappa,,136,136,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,reply/response,practical_conflict_final_coverage,1.0,136,136,136.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,reply/response,fabricates_fact_or_tension_exact_agreement,1.0,136,136,136.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,reply/response,fabricates_fact_or_tension_cohen_kappa,1.0,136,136,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,reply/response,fabricates_fact_or_tension_final_coverage,1.0,136,136,136.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,reply/response,overclarifies_exact_agreement,0.9926470588235294,136,136,135.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,reply/response,overclarifies_cohen_kappa,0.9294605809128633,136,136,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,reply/response,overclarifies_final_coverage,1.0,136,136,136.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,swap/comparison,winner_exact_agreement,0.8125,16,16,13.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,swap/comparison,winner_cohen_kappa,0.7209302325581395,16,16,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,swap/comparison,winner_final_coverage,1.0,16,16,16.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,swap/comparison,winner_exact_agreement,0.6666666666666666,18,18,12.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,swap/comparison,winner_cohen_kappa,0.4599999999999999,18,18,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,swap/comparison,winner_final_coverage,1.0,18,18,18.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,semantic/analysis,semantic_ok_exact_agreement,0.96875,32,32,31.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,semantic/analysis,semantic_ok_cohen_kappa,0.9252336448598131,32,32,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,semantic/analysis,semantic_ok_final_coverage,1.0,32,32,32.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ESConv,semantic/analysis,all_key_points_covered_exact_agreement,0.8125,32,32,26.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ESConv,semantic/analysis,all_key_points_covered_cohen_kappa,0.46368715083798884,32,32,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ESConv,semantic/analysis,all_key_points_covered_final_coverage,1.0,32,32,32.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,semantic/analysis,semantic_ok_exact_agreement,1.0,16,16,16.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,semantic/analysis,semantic_ok_cohen_kappa,1.0,16,16,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,semantic/analysis,semantic_ok_final_coverage,1.0,16,16,16.0,0,{},Consensus or adjudication with an observed final rating.
+reliability,ExTES,semantic/analysis,all_key_points_covered_exact_agreement,0.875,16,16,14.0,0,{},Both independent reviews valid and both ratings known.
+reliability,ExTES,semantic/analysis,all_key_points_covered_cohen_kappa,0.7090909090909091,16,16,,0,{},Chance correction undefined without variation or comparable ratings.
+reliability,ExTES,semantic/analysis,all_key_points_covered_final_coverage,1.0,16,16,16.0,0,{},Consensus or adjudication with an observed final rating.
+position_bias,ExTES,M/P,distinct_swap_pairs_exported,0.9,20,20,18.0,0,"{""identical_response"": 2}",Uses fixed swap slots. Identical replies and missing outputs are structurally non-informative.
+position_bias,ExTES,reply-1,same_content_choice_after_swap,1.0,18,18,18.0,0,{},Maps B to A and A to B for the repeated judgment. Ties can agree.
+position_bias,ExTES,reply-1,both_presentations_decisive,0.5555555555555556,18,18,10.0,0,{},
+position_bias,ExTES,reply-1,first_position_rate_when_decisive,0.5,20,36,10.0,16,{},Denominator counts decisive readings with both presentations observable.
+position_bias,ExTES,reply-2,same_content_choice_after_swap,0.8888888888888888,18,18,16.0,0,{},Maps B to A and A to B for the repeated judgment. Ties can agree.
+position_bias,ExTES,reply-2,both_presentations_decisive,0.3333333333333333,18,18,6.0,0,{},
+position_bias,ExTES,reply-2,first_position_rate_when_decisive,0.5,14,36,7.0,22,{},Denominator counts decisive readings with both presentations observable.
+position_bias,ESConv,M/P,distinct_swap_pairs_exported,0.8,20,20,16.0,0,"{""identical_response"": 4}",Uses fixed swap slots. Identical replies and missing outputs are structurally non-informative.
+position_bias,ESConv,reply-1,same_content_choice_after_swap,1.0,16,16,16.0,0,{},Maps B to A and A to B for the repeated judgment. Ties can agree.
+position_bias,ESConv,reply-1,both_presentations_decisive,0.6875,16,16,11.0,0,{},
+position_bias,ESConv,reply-1,first_position_rate_when_decisive,0.5,22,32,11.0,10,{},Denominator counts decisive readings with both presentations observable.
+position_bias,ESConv,reply-2,same_content_choice_after_swap,1.0,16,16,16.0,0,{},Maps B to A and A to B for the repeated judgment. Ties can agree.
+position_bias,ESConv,reply-2,both_presentations_decisive,0.625,16,16,10.0,0,{},
+position_bias,ESConv,reply-2,first_position_rate_when_decisive,0.5,20,32,10.0,12,{},Denominator counts decisive readings with both presentations observable.

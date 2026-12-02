@@ -1,0 +1,16 @@
+{
+  "generator": "Qwen2.5-7B-Instruct",
+  "judge": "Meta-Llama-3.1-8B-Instruct",
+  "retriever": "bge-large-en-v1.5",
+  "history_tokens": 3072,
+  "example_tokens": 1200,
+  "reply_tokens": 256,
+  "query_analysis_tokens": 256,
+  "candidate_analysis_tokens": 192,
+  "rank_tokens": 160,
+  "judge_tokens": 144,
+  "batch": 2,
+  "precision": "bfloat16",
+  "decoding": "greedy/sdpa/left",
+  "repair_attempts": 1
+}

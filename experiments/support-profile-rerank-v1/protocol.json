@@ -1,0 +1,51 @@
+{
+  "id": "support-profile-rerank-v1",
+  "baseline_commit": "edb0f445ca53c604a07e3c4652a916da64e4ce98",
+  "dataset": "ESConv author-expanded 1300-dialogue dataset, official valid, complete supporter blocks",
+  "main_queries": 2156,
+  "pal_subset_queries": 1620,
+  "source_dialogues_per_table": 195,
+  "candidate_pool": {"retrieval_depth": 20, "visible_cases": 8, "generation_examples": 3},
+  "methods": {
+    "baseline": "无档案提取",
+    "pal": "PAL 会内档案",
+    "spin": "SPIN 分阶段状态",
+    "care": "CARE 当轮画像",
+    "ag_ctr2": "AG-CTR² 当轮评价链"
+  },
+  "pal": {
+    "author_commit": "a6e38cf621198cf78ed7aee5894a52c6971543ff",
+    "index": "persona_list[number_of_seeker_messages_before_current_block - 3]",
+    "missing_counts": {"history_too_short": 511, "empty_after_cleaning": 25},
+    "missing_policy": "PAL shares the baseline request. SPIN skips core compilation and may elicit a grounded situational state."
+  },
+  "ranker": {
+    "prompt": "Frozen P psychology principles and original eight anonymized candidates",
+    "representation_field": "user_information",
+    "representation_max_qwen_tokens": 160,
+    "output_max_tokens": 160,
+    "namespace": "support-fit-v1/P/ranking",
+    "invalid_ranking_retries": 1,
+    "fallback": "BGE pool order"
+  },
+  "generator": {
+    "model": "Qwen2.5-7B-Instruct",
+    "route": "B neutral generation_request",
+    "namespace": "support-fit-v1/generation",
+    "precision": "bfloat16",
+    "decoding": "greedy/sdpa/left",
+    "batch": 2,
+    "extra_state_tokens": 0,
+    "max_output_tokens": 256
+  },
+  "scoring": {
+    "lexical_protocol": "dual-valid author COCO/NLGEval with fixed nltk English punkt_tab",
+    "bertscore": "RoBERTa-large 17 active layers FP32",
+    "bootstrap": {"clusters": "source_dialogue_id", "draws": 10000, "seed": 20261117, "interval": "pointwise 95% percentile"},
+    "comparisons": [["pal", "baseline"], ["spin", "baseline"], ["care", "baseline"], ["ag_ctr2", "baseline"]]
+  },
+  "execution_scope": {
+    "stage_one": "offline data, historical replay, local tokenizer, simulated requests, independent research review handoff",
+    "stage_two": "the original research conversation reviews the exact commit, then runs fixed smoke, verifies it and runs full"
+  }
+}

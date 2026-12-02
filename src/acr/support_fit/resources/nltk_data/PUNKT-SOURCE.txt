@@ -1,0 +1,6 @@
+Punkt Tokenizer Models
+Author: Jan Strunk
+Resource: punkt_tab/english, official nltk_data package
+Package metadata: https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/tokenizers/punkt_tab.xml
+Package: https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/tokenizers/punkt_tab.zip
+The four English model-data files are byte-for-byte copies of the pinned local audit resource. SHA-256 values are in ../../vendor/esconv_coco/PROVENANCE.json relative to support_fit. LICENSE-NLTK.txt preserves the installed nltk3.9.1 package license.

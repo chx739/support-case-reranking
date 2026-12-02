@@ -1,0 +1,17 @@
+{
+  "version": "optimal-matching-retrieval-10h-v1",
+  "parent": "../optimal-matching-retrieval-v1/protocol.json",
+  "scope": "ESConv valid paired pilot, train-only bank, core methods only",
+  "seed": 20261120,
+  "tier_priority": [[10150,256],[4096,256],[2048,256],[2048,192],[1024,128],[512,64]],
+  "calibration": {"cases": 128, "distinct_train_query_options": [16,32,64], "interleave_length_quartiles": true},
+  "wall_clock_seconds": 36000,
+  "minimum_closeout_reserve_seconds": 4500,
+  "max_inference_elapsed_seconds": 31500,
+  "cost_margin": 1.30,
+  "block_complete_dialogues": 8,
+  "targets_per_dialogue": 2,
+  "primary_metric": "BERT17",
+  "valid_interval": 0.95,
+  "test": "sealed"
+}

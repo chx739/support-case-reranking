@@ -1,0 +1,13 @@
+{
+  "version": "optimal-matching-retrieval-v1",
+  "core_methods": ["semantic", "support", "generic_hybrid", "support_hybrid", "refusal", "prerequisite"],
+  "external_method": "cograg",
+  "primary_comparisons": [["support_hybrid", "generic_hybrid"], ["prerequisite", "refusal"]],
+  "metrics": {"primary": "BERT17", "primary_interval": 0.975, "descriptive_interval": 0.95, "bootstrap_draws": 10000, "cluster": "source_dialogue_id", "seed": 20261117},
+  "selection": {"train_cases": 10150, "retrieval_depth": 20, "rerank_count": 8, "generate_count": 3, "projection_tokens": 64, "fusion": "semantic-first alternating unique case IDs", "cograg_weights": [0.5, 0.3, 0.2]},
+  "blinding": "Derive the A-H permutation of positions from the historical semantic baseline per query. Apply it to each arm's own ordered eight; fallback uses its pre-blinding order.",
+  "splits": {"development_queries": 64, "development_documents": 128, "seed": 20261120, "valid_queries": 2156, "test_rule": "official test, contiguous user block followed by a complete supporter block"},
+  "controlled": {"formal_scenarios_per_kind": 32, "development_scenarios_per_kind": 8},
+  "generation": "Frozen neutral Qwen2.5-7B-Instruct, retained inputs only",
+  "test_lock": "Freeze implementation, protocol, model manifests and verified external-inclusive validation outputs before test."
+}

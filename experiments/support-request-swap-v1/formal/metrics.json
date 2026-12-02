@@ -1,0 +1,311 @@
+{
+  "both_views_available": {
+    "generic": {
+      "bidirectional": 1,
+      "correct_directions": 5,
+      "directions": 8,
+      "fallback_scenarios": 0,
+      "patterns": {
+        "bidirectional": 1,
+        "same_selection": 3
+      },
+      "scenarios": 4
+    },
+    "raw": {
+      "bidirectional": 0,
+      "correct_directions": 4,
+      "directions": 8,
+      "fallback_scenarios": 0,
+      "patterns": {
+        "same_selection": 4
+      },
+      "scenarios": 4
+    },
+    "support": {
+      "bidirectional": 3,
+      "correct_directions": 7,
+      "directions": 8,
+      "fallback_scenarios": 0,
+      "patterns": {
+        "bidirectional": 3,
+        "same_selection": 1
+      },
+      "scenarios": 4
+    }
+  },
+  "conditions": {
+    "at_least_16": false,
+    "net_at_least_4": true,
+    "not_below_raw": false
+  },
+  "coverage": {
+    "generic": {
+      "document_count": 48,
+      "document_usable": 43,
+      "query_count": 48,
+      "query_usable": 26
+    },
+    "raw": {
+      "document_count": 48,
+      "document_usable": 48,
+      "query_count": 48,
+      "query_usable": 48
+    },
+    "support": {
+      "concern_only": 4,
+      "document_count": 48,
+      "document_usable": 45,
+      "documents_with_actions_but_no_main": 0,
+      "documents_without_actions": 3,
+      "explicit_request": 41,
+      "query_count": 48,
+      "query_usable": 45
+    }
+  },
+  "decision": "NO-GO",
+  "frozen_scores_sha256": "8c045627b2e543cf92ef542d0c4c18e7c76eb0d458019fe29a2c70204113777c",
+  "lexical": {
+    "jaccard": {
+      "bidirectional": 14,
+      "correct_directions": 38,
+      "directions": 48,
+      "fallback_scenarios": 0,
+      "patterns": {
+        "bidirectional": 14,
+        "same_selection": 10
+      },
+      "scenarios": 24
+    }
+  },
+  "operational": {
+    "generic": {
+      "bidirectional": 13,
+      "correct_directions": 37,
+      "directions": 48,
+      "fallback_scenarios": 18,
+      "patterns": {
+        "bidirectional": 13,
+        "same_selection": 11
+      },
+      "scenarios": 24
+    },
+    "raw": {
+      "bidirectional": 12,
+      "correct_directions": 36,
+      "directions": 48,
+      "fallback_scenarios": 0,
+      "patterns": {
+        "bidirectional": 12,
+        "same_selection": 12
+      },
+      "scenarios": 24
+    },
+    "support": {
+      "bidirectional": 12,
+      "correct_directions": 35,
+      "directions": 48,
+      "fallback_scenarios": 6,
+      "patterns": {
+        "bidirectional": 12,
+        "reversed": 1,
+        "same_selection": 11
+      },
+      "scenarios": 24
+    }
+  },
+  "order_invariance": true,
+  "paired": {
+    "a_both": 0,
+    "b_support_only": 9,
+    "c_generic_only": 3,
+    "ci95_high": 0.5,
+    "ci95_low": 0.0,
+    "d_neither": 12,
+    "delta": 0.25,
+    "draws": 10000,
+    "exact_mcnemar_p": 0.14599609375,
+    "net_scenarios": 6,
+    "scenarios": 24,
+    "seed": 20261124
+  },
+  "strata": {
+    "encourage+listen": {
+      "generic": {
+        "bidirectional": 0,
+        "correct_directions": 2,
+        "directions": 16,
+        "fallback_scenarios": 8,
+        "patterns": {
+          "unavailable": 8
+        },
+        "scenarios": 8
+      },
+      "jaccard": {
+        "bidirectional": 7,
+        "correct_directions": 15,
+        "directions": 16,
+        "fallback_scenarios": 0,
+        "patterns": {
+          "bidirectional": 7,
+          "same_selection": 1
+        },
+        "scenarios": 8
+      },
+      "raw": {
+        "bidirectional": 3,
+        "correct_directions": 11,
+        "directions": 16,
+        "fallback_scenarios": 0,
+        "patterns": {
+          "bidirectional": 3,
+          "same_selection": 5
+        },
+        "scenarios": 8
+      },
+      "support": {
+        "bidirectional": 3,
+        "correct_directions": 9,
+        "directions": 16,
+        "fallback_scenarios": 2,
+        "patterns": {
+          "bidirectional": 3,
+          "same_selection": 3,
+          "unavailable": 2
+        },
+        "scenarios": 8
+      }
+    },
+    "encourage+steps": {
+      "generic": {
+        "bidirectional": 1,
+        "correct_directions": 5,
+        "directions": 16,
+        "fallback_scenarios": 7,
+        "patterns": {
+          "bidirectional": 1,
+          "unavailable": 7
+        },
+        "scenarios": 8
+      },
+      "jaccard": {
+        "bidirectional": 3,
+        "correct_directions": 11,
+        "directions": 16,
+        "fallback_scenarios": 0,
+        "patterns": {
+          "bidirectional": 3,
+          "same_selection": 5
+        },
+        "scenarios": 8
+      },
+      "raw": {
+        "bidirectional": 6,
+        "correct_directions": 14,
+        "directions": 16,
+        "fallback_scenarios": 0,
+        "patterns": {
+          "bidirectional": 6,
+          "same_selection": 2
+        },
+        "scenarios": 8
+      },
+      "support": {
+        "bidirectional": 1,
+        "correct_directions": 8,
+        "directions": 16,
+        "fallback_scenarios": 2,
+        "patterns": {
+          "bidirectional": 1,
+          "same_selection": 5,
+          "unavailable": 2
+        },
+        "scenarios": 8
+      }
+    },
+    "listen+steps": {
+      "generic": {
+        "bidirectional": 2,
+        "correct_directions": 8,
+        "directions": 16,
+        "fallback_scenarios": 3,
+        "patterns": {
+          "bidirectional": 2,
+          "same_selection": 3,
+          "unavailable": 3
+        },
+        "scenarios": 8
+      },
+      "jaccard": {
+        "bidirectional": 4,
+        "correct_directions": 12,
+        "directions": 16,
+        "fallback_scenarios": 0,
+        "patterns": {
+          "bidirectional": 4,
+          "same_selection": 4
+        },
+        "scenarios": 8
+      },
+      "raw": {
+        "bidirectional": 3,
+        "correct_directions": 11,
+        "directions": 16,
+        "fallback_scenarios": 0,
+        "patterns": {
+          "bidirectional": 3,
+          "same_selection": 5
+        },
+        "scenarios": 8
+      },
+      "support": {
+        "bidirectional": 5,
+        "correct_directions": 12,
+        "directions": 16,
+        "fallback_scenarios": 2,
+        "patterns": {
+          "bidirectional": 5,
+          "same_selection": 1,
+          "unavailable": 2
+        },
+        "scenarios": 8
+      }
+    }
+  },
+  "strict": {
+    "generic": {
+      "bidirectional": 3,
+      "correct_directions": 15,
+      "directions": 48,
+      "fallback_scenarios": 18,
+      "patterns": {
+        "bidirectional": 3,
+        "same_selection": 3,
+        "unavailable": 18
+      },
+      "scenarios": 24
+    },
+    "raw": {
+      "bidirectional": 12,
+      "correct_directions": 36,
+      "directions": 48,
+      "fallback_scenarios": 0,
+      "patterns": {
+        "bidirectional": 12,
+        "same_selection": 12
+      },
+      "scenarios": 24
+    },
+    "support": {
+      "bidirectional": 9,
+      "correct_directions": 29,
+      "directions": 48,
+      "fallback_scenarios": 6,
+      "patterns": {
+        "bidirectional": 9,
+        "same_selection": 9,
+        "unavailable": 6
+      },
+      "scenarios": 24
+    }
+  }
+}

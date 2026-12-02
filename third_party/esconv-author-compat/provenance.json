@@ -1,0 +1,71 @@
+{
+  "esconv_commit": "f262d062ad74cb39b17ea476facc81568ddcba24",
+  "esconv_license": "esconv/LICENSE (CC BY-NC 4.0 upstream repository license)",
+  "esconv_repository": "https://github.com/thu-coai/Emotional-Support-Conversation",
+  "files": [
+    {
+      "path": "esconv/inputters/vanilla.py",
+      "sha256": "6fbe8fdaf0b42dfd616161d1906c80671477a036c0e3e12819395cd1d8259a78",
+      "source": "https://github.com/thu-coai/Emotional-Support-Conversation/blob/f262d062ad74cb39b17ea476facc81568ddcba24/codes_zcj/inputters/vanilla.py"
+    },
+    {
+      "path": "esconv/inputters/inputter_utils.py",
+      "sha256": "f058ce6ce6f4adc80e47f6f8af60ae2c8b75da50ef87a140ace53d99fb9e4507",
+      "source": "https://github.com/thu-coai/Emotional-Support-Conversation/blob/f262d062ad74cb39b17ea476facc81568ddcba24/codes_zcj/inputters/inputter_utils.py"
+    },
+    {
+      "path": "esconv/RUN/infer_vanilla.sh",
+      "sha256": "4dcccfa5611294b2ad1d8bb1f761a6ae671d11dad57df0f76a5b298d06d8df77",
+      "source": "https://github.com/thu-coai/Emotional-Support-Conversation/blob/f262d062ad74cb39b17ea476facc81568ddcba24/codes_zcj/RUN/infer_vanilla.sh"
+    },
+    {
+      "path": "esconv/env.yml",
+      "sha256": "b3b2c701a571115d256de5fcc144bf030fd1dc67623727127d609b1fbc0665ac",
+      "source": "https://github.com/thu-coai/Emotional-Support-Conversation/blob/f262d062ad74cb39b17ea476facc81568ddcba24/codes_zcj/env.yml"
+    },
+    {
+      "path": "esconv/LICENSE",
+      "sha256": "82656a050544ab820c9aa7b61433f5181f8e80cacd042377140962a3e3eb5721",
+      "source": "https://github.com/thu-coai/Emotional-Support-Conversation/blob/f262d062ad74cb39b17ea476facc81568ddcba24/LICENSE"
+    },
+    {
+      "path": "tokenizer/vocab.json",
+      "sha256": "d1a0271afcf03a8feb759aae85b1459056f613da320ee9ead73cc55a5a3e62e8",
+      "source": "https://github.com/thu-coai/Emotional-Support-Conversation/blob/f262d062ad74cb39b17ea476facc81568ddcba24/codes_zcj/Blenderbot_small-90M/vocab.json"
+    },
+    {
+      "path": "tokenizer/merges.txt",
+      "sha256": "28a5efe0c1e1d9d6150de4855d497c3a887022a172af149a55d7d7d9c5b464b4",
+      "source": "https://github.com/thu-coai/Emotional-Support-Conversation/blob/f262d062ad74cb39b17ea476facc81568ddcba24/codes_zcj/Blenderbot_small-90M/merges.txt"
+    },
+    {
+      "path": "tokenizer/config.json",
+      "sha256": "012964c0bd34a63b068d0059083fdb057fdd24f73cc9b06de4dd4d20f0b3993d",
+      "source": "https://github.com/thu-coai/Emotional-Support-Conversation/blob/f262d062ad74cb39b17ea476facc81568ddcba24/codes_zcj/Blenderbot_small-90M/config.json"
+    },
+    {
+      "path": "transformers-4.9.2/tokenization_utils_base.py",
+      "sha256": "bc77b4b927bd712cc6f817f18ded379323ea5df5760acdfdd8692befdc726ae7",
+      "source": "https://github.com/huggingface/transformers/blob/v4.9.2/src/transformers/tokenization_utils_base.py"
+    },
+    {
+      "path": "transformers-4.9.2/tokenization_utils.py",
+      "sha256": "d8189ec4dbdd8e6019d215892a03c33a0c604ff3492c48c0ff26ff29664a5409",
+      "source": "https://github.com/huggingface/transformers/blob/v4.9.2/src/transformers/tokenization_utils.py"
+    },
+    {
+      "path": "transformers-4.9.2/tokenization_blenderbot_small.py",
+      "sha256": "aae6e214dd599485d5c89bc8b5dfe20562caced6e7f4ffe57177fd691b10085b",
+      "source": "https://github.com/huggingface/transformers/blob/v4.9.2/src/transformers/models/blenderbot_small/tokenization_blenderbot_small.py"
+    },
+    {
+      "path": "transformers-4.9.2/LICENSE",
+      "sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049",
+      "source": "https://github.com/huggingface/transformers/blob/v4.9.2/LICENSE"
+    }
+  ],
+  "scope": "Fixed tokenizer assets and unmodified source used solely for author-compatible data and independent oracle; no model weights.",
+  "transformers_license": "transformers-4.9.2/LICENSE (Apache 2.0)",
+  "transformers_repository": "https://github.com/huggingface/transformers",
+  "transformers_version": "4.9.2"
+}
